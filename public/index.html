@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf5">
+  <meta name="description" content="Odkrywaj emocje, poznawaj swoje ciało i lepiej rozumiej siebie. Interaktywne narzędzia psychoedukacyjne.">
+  <title>Przestrzeń emocji – poznaj siebie</title>
+  <style>
+    :root {
+      --ink: #383746;
+      --muted: #777383;
+      --cream: #fffaf5;
+      --pink: #f5dce5;
+      --lilac: #e8e1f5;
+      --green: #e1eee4;
+      --yellow: #f8edcf;
+      --blue: #dcebf1;
+      --accent: #92749f;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      max-width: 1160px;
+      margin: auto;
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: bold;
+      color: #80668e;
+    }
+
+    nav { display: flex; gap: 25px; font-size: 14px; }
+    nav a:hover { color: var(--accent); }
+
+    .hero {
+      max-width: 1160px;
+      margin: 30px auto 70px;
+      padding: 65px 55px;
+      border-radius: 32px;
+      background: linear-gradient(120deg, #f5e1e8, #ece5f6 55%, #e3eee5);
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      align-items: center;
+      gap: 35px;
+      overflow: hidden;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 11px;
+      font-weight: bold;
+      color: #796687;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 5vw, 61px);
+      line-height: 1.12;
+      font-weight: normal;
+      margin: 16px 0;
+    }
+
+    .hero p { max-width: 520px; color: #615b6c; font-size: 17px; }
+
+    .cta {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 13px 23px;
+      background: #80668e;
+      color: white;
+      border-radius: 30px;
+      font-size: 14px;
+      transition: transform .2s;
+    }
+
+    .cta:hover { transform: translateY(-3px); }
+
+    .hero-art {
+      font-size: 125px;
+      text-align: center;
+      filter: drop-shadow(0 10px 12px #9b829044);
+    }
+
+    .section {
+      max-width: 1160px;
+      margin: 0 auto 75px;
+      padding: 0 28px;
+    }
+
+    .section-heading { margin-bottom: 27px; }
+
+    h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 34px;
+      margin: 0 0 8px;
+    }
+
+    .section-heading p { color: var(--muted); margin: 0; }
+
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .tool {
+      min-height: 230px;
+      padding: 25px;
+      border-radius: 23px;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .tool:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px #44334a12;
+    }
+
+    .tool.pink { background: var(--pink); }
+    .tool.green { background: var(--green); }
+    .tool.lilac { background: var(--lilac); }
+    .tool.yellow { background: var(--yellow); }
+    .tool.blue { background: var(--blue); }
+
+    .tool-icon { font-size: 39px; }
+    .tool h3 { font-family: Georgia, serif; font-size: 23px; margin: 12px 0 5px; }
+    .tool p { font-size: 14px; color: #625e69; margin: 0; }
+
+    .about {
+      max-width: 900px;
+      margin: 0 auto 80px;
+      padding: 45px 30px;
+      text-align: center;
+      background: #f1eee8;
+      border-radius: 28px;
+    }
+
+    .about p { color: var(--muted); max-width: 650px; margin: 12px auto; }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      header { padding: 18px 20px; }
+      nav { gap: 12px; font-size: 12px; }
+      .hero {
+        margin: 15px 15px 50px;
+        padding: 38px 25px;
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero p { margin: auto; }
+      .hero-art { font-size: 85px; }
+      .section { padding: 0 18px; }
+      .tools { grid-template-columns: 1fr; }
+      .tool { min-height: 180px; }
+      h2 { font-size: 29px; }
+      .about { margin: 0 15px 55px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#">Przestrzeń emocji</a>
+    <nav>
+      <a href="#narzedzia">Narzędzia</a>
+      <a href="#o-projekcie">O projekcie</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Twoja przestrzeń do samopoznania</div>
+        <h1>Poczuj. Zauważ. Zrozum siebie.</h1>
+        <p>
+          Odkrywaj swoje emocje, poznawaj sygnały płynące z ciała
+          i dowiaduj się więcej o swoich potrzebach. W swoim tempie,
+          z ciekawością i bez oceniania.
+        </p>
+        <a class="cta" href="#narzedzia">Odkryj narzędzia →</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">🌷</div>
+    </section>
+
+    <section class="section" id="narzedzia">
+      <div class="section-heading">
+        <h2>Odkryj swoje narzędzia</h2>
+        <p>Małe kroki w stronę lepszego rozumienia siebie.</p>
+      </div>
+
+      <div class="tools">
+        <a class="tool pink" href="#kolo-emocji">
+          <div class="tool-icon">🌈</div>
+          <h3>Koło emocji</h3>
+          <p>Znajdź słowa, które pomogą Ci nazwać to, co czujesz.</p>
+        </a>
+
+        <a class="tool green" href="#mapa-ciala">
+          <div class="tool-icon">🌿</div>
+          <h3>Mapa ciała</h3>
+          <p>Zauważ napięcia, odczucia i sygnały płynące z ciała.</p>
+        </a>
+
+        <a class="tool lilac" href="#dziennik">
+          <div class="tool-icon">📖</div>
+          <h3>Dziennik emocji</h3>
+          <p>Zatrzymaj się i przyjrzyj temu, czego teraz doświadczasz.</p>
+        </a>
+
+        <a class="tool yellow" href="#potrzeby">
+          <div class="tool-icon">💛</div>
+          <h3>Koło potrzeb</h3>
+          <p>Odkrywaj potrzeby, które mogą kryć się za emocjami.</p>
+        </a>
+
+        <a class="tool blue" href="#regulacja">
+          <div class="tool-icon">🫧</div>
+          <h3>Regulacja emocji</h3>
+          <p>Poznaj ćwiczenia wspierające w trudniejszych chwilach.</p>
+        </a>
+
+        <a class="tool pink" href="#wiedza">
+          <div class="tool-icon">🌼</div>
+          <h3>Strefa wiedzy</h3>
+          <p>Dowiedz się więcej o emocjach, stresie i układzie nerwowym.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="about" id="o-projekcie">
+      <div class="eyebrow">Kilka słów o tej przestrzeni</div>
+      <h2>Nie musisz wiedzieć od razu.</h2>
+      <p>
+        Czasem trudno nazwać to, co dzieje się w naszym wnętrzu.
+        Ta przestrzeń powstaje po to, aby pomagać w odkrywaniu,
+        rozumieniu i oswajaniu własnych doświadczeń.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Przestrzeń emocji · Miejsce na poznawanie siebie
+  </footer>
+
+</body>
+</html>
